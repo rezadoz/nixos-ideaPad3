@@ -19,6 +19,7 @@
     #retroarch
     #steam                  # redundant — using programs.steam.enable
     protonup-qt
+    tor-browser
     tlrc                    # tldr
     wineWow64Packages.waylandFull
     winetricks
@@ -31,6 +32,7 @@
     cryptsetup
     fastfetch
     file
+    gnupg
     hunspellDicts.en-us-large
     imagemagick
     lsd
